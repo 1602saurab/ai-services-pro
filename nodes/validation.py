@@ -5,11 +5,6 @@ def validation_node(state):
         state['validated'] = True 
     else:
         state['validated'] = False 
+    return state 
 
 
-# state['data'] = {
-#         "customer_id": "c123",
-#         "amount": 50000,
-#         "status": "PENDING",
-#         "validation": True 
-#     }
